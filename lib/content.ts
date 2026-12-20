@@ -78,15 +78,12 @@ export const SITE_CONTENT = {
     { label: "Contact", href: "#contact", id: "contact" },
   ] as NavLink[],
   hero: {
-    greeting: "Hi there, Abinaya Velliyangiri here!",
     headlineTop: "SOFTWARE",
     headlineBottom: "DEVELOPER",
     taglineLeft:
       "Somewhere between an idea and its implementation, you'll find me.",
     taglineRight:
       "M.Sc. Software Systems Student & Aspiring Software Developer",
-    focusStrip:
-      "Currently exploring → Artificial Intelligence ✦ Web Development ✦ Computer Vision",
     locationLine: "Tamil Nadu, India · Open to internships & hackathons",
     primaryCta: {
       label: "Peek at My Work",

@@ -85,13 +85,6 @@ export default function Hero() {
           className="pointer-events-none absolute inset-0 z-10 bg-page"
         />
       )}
-      {/* Top Greeting */}
-      <div className="relative z-10 mx-auto w-full max-w-[1440px]">
-        <p className="text-lg sm:text-xl font-normal text-ink">
-          {hero.greeting}
-        </p>
-      </div>
-
       {/* Hanging Lanyard ID Badge (direct child of section so strap starts at y = 0) */}
       <motion.div
         style={
@@ -293,7 +286,6 @@ export default function Hero() {
               {hero.taglineLeft}
             </p>
             <div className="space-y-1 text-xs sm:text-sm font-normal text-ink/85">
-              <p>{hero.focusStrip}</p>
               <p>{hero.locationLine}</p>
             </div>
             <div className="flex flex-wrap items-center gap-3 pt-2">
