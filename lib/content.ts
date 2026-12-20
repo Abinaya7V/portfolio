@@ -78,6 +78,7 @@ export const SITE_CONTENT = {
     { label: "Contact", href: "#contact", id: "contact" },
   ] as NavLink[],
   hero: {
+    greeting: "Hi there, Abinaya Velliyangiri here!",
     headlineTop: "SOFTWARE",
     headlineBottom: "DEVELOPER",
     taglineLeft:
