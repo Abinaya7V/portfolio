@@ -2,26 +2,55 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+html {
+  scroll-behavior: smooth;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #E4E3E1;
+  color: #0E1116;
+  overflow-x: hidden;
 }
 
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
+/* Soft diagonal brushed-light sweep for the hero */
+.hero-gradient {
+  background: linear-gradient(
+    225deg,
+    #4F7385 0%,
+    #7B96A4 28%,
+    #A9B0B4 55%,
+    #DCEBF5 100%
+  );
+  background-size: 160% 160%;
+  animation: gradientSweep 24s ease-in-out infinite;
+}
+
+@keyframes gradientSweep {
+  0% {
+    background-position: 0% 50%;
   }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-gradient {
+    animation: none;
+    background-position: 50% 50%;
+  }
+}
+
+.section-y {
+  padding-top: clamp(3.5rem, 6vw, 5.5rem);
+  padding-bottom: 0;
 }
